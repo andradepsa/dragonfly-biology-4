@@ -1,0 +1,13 @@
+{
+  "project": "Dragonfly Biology",
+  "discipline": "Biology",
+  "disciplines": [
+    "Biology"
+  ],
+  "discipline_code": "bio4",
+  "volume": 4,
+  "repository": "dragonfly-biology-4",
+  "site_base": "https://andradepsa.github.io/dragonfly-biology-4",
+  "central_source": "andradepsa/dragonfly",
+  "limit_bytes": 1000000000
+}
